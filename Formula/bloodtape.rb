@@ -1,7 +1,6 @@
 class Bloodtape < Formula
   desc "Record terminal demos as GIFs and check that they still tell the truth"
   homepage "https://github.com/karamage/bloodtape"
-  version "0.1.0"
   license "MIT"
 
   on_macos do
